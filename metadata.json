@@ -1,0 +1,5 @@
+{
+  "name": "MarketPulse AI (智投研报)",
+  "description": "一个基于 Gemini 的智能股票分析助手。支持自选股管理，实时获取最新财经新闻，按时间线整理资讯，并自动生成个股动态分析报告。",
+  "requestFramePermissions": []
+}
